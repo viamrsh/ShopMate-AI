@@ -1009,7 +1009,7 @@ These specifications describe the development environment, not formally benchmar
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/viamrsh/ShopMate-AI
+git clone https://github.com/viamrsh/ShopMate-AI.git
 cd ShopMate-AI
 ```
 
