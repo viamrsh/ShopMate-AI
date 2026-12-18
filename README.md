@@ -1009,12 +1009,10 @@ These specifications describe the development environment, not formally benchmar
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ShopMate-AI.git
-
+git clone https://github.com/viamrsh/ShopMate-AI
 cd ShopMate-AI
 ```
 
-Replace `YOUR_USERNAME` with the repository owner's GitHub username.
 
 ### Step 2 — Install Ollama
 
@@ -1558,35 +1556,6 @@ Potential contribution areas include:
 - User interface improvements.
 - Agentic AI capabilities.
 - Production deployment.
-
----
-
-## 📄 License
-
-A repository license has not yet been specified.
-
-Third-party libraries, language models, and voice models remain subject to their respective licenses.
-
----
-
-## 👨‍💻 Author
-
-### Viamrsh P S
-
-B.Tech — Robotics and Artificial Intelligence  
-SASTRA Deemed University, India
-
-Areas of interest:
-
-- Artificial Intelligence and Machine Learning
-- Agentic AI and Generative AI
-- Large Language Models
-- Robotics and Automation
-- Computer Vision
-- Software Engineering
-- Intelligent Systems Development
-
-ShopMate AI combines my interest in artificial intelligence and intelligent automation with practical experience in retail order and inventory management.
 
 ---
 
